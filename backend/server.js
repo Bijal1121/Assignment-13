@@ -7,7 +7,7 @@ app.use(express.json());
 app.use(cors());
 
 // Connect to MongoDB
-mongoose.connect("mongodb+srv://admin:0123456789@inventorycluster.m1zwtah.mongodb.net/?appName=inventoryCluster")
+mongoose.connect("REPLACE_WITH_ENV_VARIABLE")
 .then(() => {
     console.log("Connected to MongoDB");
 }).catch((err) => {
